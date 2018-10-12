@@ -5,6 +5,7 @@
 * [Aula 04 (21-09-2018) - _Kotlin Tour_](#aula-04)
 * [Aula 05 (27-09-2018) - _Kotlin Tour_](#aula-05)
 * [Aula 06 (28-09-2018) - Ambiente de desenvolvimento](#aula-06)
+* [Aula 07 (04-10-2018) - Activities - Introdução](#aula-07)
 
 
 ---
@@ -94,10 +95,38 @@ _28-09-2018 (15h30/18h30 - LS2)_
 * Correr a aplicação em cada um dos _devices_ criados
 * Alterar o ficheiro `activity_main.xml` de modo a que a activity tenha dois botões: um de incremento e outro de decremento, que alteram o valor numérico presente numa `textView`
 
-
-
 ---
 **Recursos**
 * [Android Studio Download](https://developer.android.com/studio/)
+
+
+## <a name="aula-07">Aula 07 - Activities - Introdução</a>
+_04-10-2018 (14h00/15h30 - LH3)_
+
+* Desenvolvimento de aplicações em Android: Introdução
+* Inversion of Control: consequências
+* Componente Activity: introdução
+    * Ciclo de vida
+       * `onCreate`
+    * Preservação de estado de apresentação
+        * `onSaveInstanceState`
+        * `onRestoreInstanceState`
+        
+* Manutenção de estado de apresentação durante reconfigurações
+  * Salvando-o através de `onSaveInstanceState`
+        - Contrato a suportar pelos dados a salvar: `Parcelable`
+    
+* Especificação de recursos (_resources_) da aplicação:
+    * Layouts: Definição da UI das Activities
+        - Utilização de `ConstraintLayout` para definição da UI 
+    * Em função da língua
+    * Em função da orientação do dispositivo
+
+---
+**Recursos**
+* [Código da aula](https://github.com/isel-leic-pdm/PDM-1819-1-LI51D/commit/5c8362a8c4a495c1b8e7533f746a62d847c9e381)
+* [Recursos em Android](https://developer.android.com/guide/topics/resources/providing-resources)
+* [ConstraintLayout](https://developer.android.com/training/constraint-layout/)
+* [Parcelable](https://developer.android.com/reference/android/os/Parcelable)
 
 
