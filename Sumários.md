@@ -6,7 +6,8 @@
 * [Aula 05 (27-09-2018) - _Kotlin Tour_](#aula-05)
 * [Aula 06 (28-09-2018) - Ambiente de desenvolvimento](#aula-06)
 * [Aula 07 (04-10-2018) - Activities - Introdução](#aula-07)
-* [Aula 08 (11-10-2018) - Activities - UserTasks e BackStack](#aula-08)
+* [Aula 08 (11-10-2018) - Activities - _User Tasks_ e _BackStack_](#aula-08)
+* [Aula 09 (12-10-2018) - Aula Prática - _UserTasks_ e _BackStack_](#aula-09)
 
 ---
 
@@ -151,6 +152,33 @@ _11-10-2018 (14h00/15h30 - LH3)_
  * [Intents: implícitos e explícitos](https://developer.android.com/guide/components/intents-filters)
  * [Código da aula](https://github.com/isel-leic-pdm/PDM-1819-1-LI51D/commit/826bfcbbfcd6cd6c4fdf4d170fd891414190d648)
 
+---
+
+## <a name="aula-09">Aula 09 - Aula prática - Activities e Intent</a>
+_12-10-2018 (15h30/18h30 - LS2)_
+
+* Objetivo da aula prática: Criar aplicação com 4 activities:
+    * `A` e `B` são activities que podem ser lançadas do _Home Screen_
+    * A tem uma caixa de texto e um botão para abrir uma nova activity, `A1`
+      * Se a caixa de texto tiver texto lança a activity `A1``
+        * Se a caixa de texto não tiver texto mostra uma mensagen através de um _Toast_, indicando que é necessário preencher a caixa de texto.
+    * `B` tem um botão para lançar a activity `B1`. 
+    * `B1` tem uma caixa de texto e 2 botões: **OK** e **Cancel**
+        * Quando é premido o botão de **OK**:
+          * Se a caixa de texto não estiver vazia, retorna como resultado `Activity.RESULT_OK` e o texto da presente na caixa de texto é enviado como dados extra no `Intent` retirnado.
+          * Se a caixa de texto não tiver texto mostra uma mensagen através de um _Toast_, indicando que é necessário preencher a caixa de texto.
+        * Quando é premido o botão de **Cancel** retorna como resultado `Activity.RESULT_CANCELED`
+      * Quando receber o resultado da execução de `B1`, `B` mostra numa `TextView` o texto retornado, caso o resultado seja `Activity.RESULT_OK` ou um `Toast` indicando que o utilizador cancelou a operação, caso o retorno seja `Activity.RESULT_CANCELED`.
 
 ---
+
+**Recursos**
+ * [&lt;Activity&gt; element on manifest](https://developer.android.com/guide/topics/manifest/activity-element)
+ * [_Introduction to Activities_](https://developer.android.com/guide/components/activities/intro-activities)
+    * [_The activity lifecycle_](https://developer.android.com/guide/components/activities/activity-lifecycle)
+    * [_Tasks and back stack_](https://developer.android.com/guide/components/activities/tasks-and-back-stack)
+* [Start an Activity](https://developer.android.com/training/basics/firstapp/starting-activity)
+* [Getting a Result from an Activity](https://developer.android.com/training/basics/intents/result)
+* [_Toats Overview_](https://developer.android.com/guide/topics/ui/notifiers/toasts)
+
 
