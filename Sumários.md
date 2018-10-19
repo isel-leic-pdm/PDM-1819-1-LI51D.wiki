@@ -8,6 +8,10 @@
 * [Aula 07 (04-10-2018) - Activities - Introdução](#aula-07)
 * [Aula 08 (11-10-2018) - Activities - _User Tasks_ e _BackStack_](#aula-08)
 * [Aula 09 (12-10-2018) - Aula Prática - _UserTasks_ e _BackStack_](#aula-09)
+* [Aula 10 (18-10-2018) - Aula 10 - Análise da solução do exercício da aula 09](#aula-10)
+*
+
+
 
 ---
 
@@ -170,8 +174,6 @@ _12-10-2018 (15h30/18h30 - LS2)_
         * Quando é premido o botão de **Cancel** retorna como resultado `Activity.RESULT_CANCELED`
       * Quando receber o resultado da execução de `B1`, `B` mostra numa `TextView` o texto retornado, caso o resultado seja `Activity.RESULT_OK` ou um `Toast` indicando que o utilizador cancelou a operação, caso o retorno seja `Activity.RESULT_CANCELED`.
 
----
-
 **Recursos**
  * [&lt;Activity&gt; element on manifest](https://developer.android.com/guide/topics/manifest/activity-element)
  * [_Introduction to Activities_](https://developer.android.com/guide/components/activities/intro-activities)
@@ -181,4 +183,15 @@ _12-10-2018 (15h30/18h30 - LS2)_
 * [Getting a Result from an Activity](https://developer.android.com/training/basics/intents/result)
 * [_Toats Overview_](https://developer.android.com/guide/topics/ui/notifiers/toasts)
 
+---
+
+## <a name="aula-10">Aula 10 - Análise da solução do exercício da aula 09</a>
+_18-10-2018 (14h00/15h30 - LH3)_
+
+* Análise da solução do exercício prático da aula 9.
+
+**Recursos**
+[Código da aula](https://github.com/isel-leic-pdm/PDM-1819-1-LI51D/commit/fd9f67c354acfc6ad164f74fca3e41639c7898c9)
+
+---
 
