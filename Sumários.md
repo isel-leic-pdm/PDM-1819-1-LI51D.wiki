@@ -191,7 +191,28 @@ _18-10-2018 (14h00/15h30 - LH3)_
 * Análise da solução do exercício prático da aula 9.
 
 **Recursos**
-[Código da aula](https://github.com/isel-leic-pdm/PDM-1819-1-LI51D/commit/fd9f67c354acfc6ad164f74fca3e41639c7898c9)
+* [Código da aula](https://github.com/isel-leic-pdm/PDM-1819-1-LI51D/commit/fd9f67c354acfc6ad164f74fca3e41639c7898c9)
+
+---
+
+## <a name="aula-11">Aula 11 - _View Model_ e _Live Data_</a>
+_19-10-2018 (15h30/18h30 - LS2)_
+
+**Parte 1**
+* _Android Architecture Components_
+    * _View Model_
+      * Armazenamento de dados relacionados com a UI (_Activities_), tendo em consideração o cíclo de vida da _Activity_
+    * _Live Data_
+        * Contentor de dados observável, tendo em consideração o cíclo de vida o observador. Apenas são notificados observadores ativos.
+
+**Parte 2**
+* Aula prática
+   * Implementação do exemplo do contador exemplificado para o _View Model_, mas agora utilizando _Live Data_
+
+**Recursos**
+* [Código da aula](https://github.com/isel-leic-pdm/PDM-1819-1-LI51D/commit/57b931a1e2d32da953b83280ebfaa8e526a054a3)
+* [View Model](https://developer.android.com/topic/libraries/architecture/viewmodel)
+* [Live Data](https://developer.android.com/topic/libraries/architecture/livedata)
 
 ---
 
