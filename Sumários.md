@@ -9,9 +9,8 @@
 * [Aula 08 (11-10-2018) - Activities - _User Tasks_ e _BackStack_](#aula-08)
 * [Aula 09 (12-10-2018) - Aula Prática - _UserTasks_ e _BackStack_](#aula-09)
 * [Aula 10 (18-10-2018) - Aula 10 - Análise da solução do exercício da aula 09](#aula-10)
-*
-
-
+* [Aula 11 (19-10-2018) - Aula 11 - _View Model_ e _Live Data_](#aula-11)
+* [Aula 12 (25-10-2018) - Aula 12 - Pedidos HTTP com a biblioteca Volley](#aula-12)
 
 ---
 
@@ -211,8 +210,26 @@ _19-10-2018 (15h30/18h30 - LS2)_
 
 **Recursos**
 * [Código da aula](https://github.com/isel-leic-pdm/PDM-1819-1-LI51D/commit/57b931a1e2d32da953b83280ebfaa8e526a054a3)
+* [Lifecycle aware components](https://developer.android.com/topic/libraries/architecture/lifecycle)
 * [View Model](https://developer.android.com/topic/libraries/architecture/viewmodel)
 * [Live Data](https://developer.android.com/topic/libraries/architecture/livedata)
 
 ---
+
+## <a name="aula-12">Aula 12 - Pedidos HTTP com a biblioteca Volley</a>
+_25-10-2018 (15h30/18h30 - LH3)_
+
+* Biblioteca Volley
+ * Realização de pedidos HTTP
+  * Biblioteca assíncrona
+    * Pedido pode ser realizado na _UI thread_
+    * _Callback_ que recebe a respsosta, executado na _UI thread_
+  * Realização de pedidos utilizando `StringRequest`
+
+**Recursos**
+* [Código da aula](https://github.com/isel-leic-pdm/PDM-1819-1-LI51D/commit/505a679002254bca1acc50c49aa6fc2827180992)
+* [Biblioteca Volley](https://developer.android.com/training/volley/)
+
+---
+
 
