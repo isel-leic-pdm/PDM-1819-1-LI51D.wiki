@@ -11,6 +11,7 @@
 * [Aula 10 (18-10-2018) - Aula 10 - Análise da solução do exercício da aula 09](#aula-10)
 * [Aula 11 (19-10-2018) - Aula 11 - _View Model_ e _Live Data_](#aula-11)
 * [Aula 12 (25-10-2018) - Aula 12 - Pedidos HTTP com a biblioteca Volley](#aula-12)
+* [Aula 13 (26-10-2018) - Aula 13 - Aula Prática](#aula-13)
 
 ---
 
@@ -229,6 +230,17 @@ _25-10-2018 (15h30/18h30 - LH3)_
 **Recursos**
 * [Código da aula](https://github.com/isel-leic-pdm/PDM-1819-1-LI51D/commit/505a679002254bca1acc50c49aa6fc2827180992)
 * [Biblioteca Volley](https://developer.android.com/training/volley/)
+
+---
+
+## <a name="aula-13">Aula 13 - Aula Prática</a>
+_26-10-2018 (15h30/18h30 - LS2)_
+
+* Aula prática de apoio à realização da 1ª parte do trabalho prático
+
+**Recursos**
+
+* [Trabalho prático Parte 1](Docs/PDM-1819-1_Trab1.pdf)
 
 ---
 
